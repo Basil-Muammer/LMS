@@ -1,0 +1,11 @@
+{
+    "javascript.preferGoToSourceDefinition": true,
+    "javascript.referencesCodeLens.enabled": true,
+    "javascript.referencesCodeLens.showOnAllFunctions": true,
+    "js/ts.implicitProjectConfig.checkJs": false,
+    "js/ts.implicitProjectConfig.experimentalDecorators": false,
+    "tailwindcssIconifyIconIntelliSense.customSvg": {
+        
+    },
+    "CodeGPT.apiKey": "DeepSeek"
+}
